@@ -1,0 +1,16 @@
+{
+  "name": "startup-diligence",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "AI due-diligence workspace where investors submit a startup and validators reach consensus on an investment verdict.",
+  "scripts": {
+    "deploy": "node scripts/deploy.mjs",
+    "receipt": "node scripts/receipt.mjs",
+    "test": "pytest -q"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "genlayer-js": "^1.1.8"
+  }
+}
